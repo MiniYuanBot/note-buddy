@@ -17,3 +17,7 @@ course: "os"
 ## L03 中断异常机制与系统调用
 
 - [03 中断处理完整流程](L03/chapters/03-hardware-software-handoff-in-interrupt-handling.md)：为什么引入中断处理的上半部和下半部
+
+## L11 页面置换与内存映射
+
+- [03 LRU及其近似算法](L11/chapters/03-lru-and-its-approximations.md)：为什么 LRU 矩阵硬件实现中行值最小者就是最近最久未用页
