@@ -16,3 +16,4 @@ course: "coa"
 - [L06 缓存](L06/index.md)
 - [L07 突破内存瓶颈的大模型推理](L07/index.md)
 - [L08 DRAM](L08/index.md)
+- [L09 多处理器与一致性](L09/index.md)
