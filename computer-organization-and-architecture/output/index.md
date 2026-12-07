@@ -17,3 +17,5 @@ course: "coa"
 - [L07 突破内存瓶颈的大模型推理](L07/index.md)
 - [L08 DRAM](L08/index.md)
 - [L09 多处理器与一致性](L09/index.md)
+- [L10 同态加密加速与大模型推理](L10/index.md)
+- [L11 GPU 体系架构](L11/index.md)
