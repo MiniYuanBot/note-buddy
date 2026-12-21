@@ -8,8 +8,10 @@ Thumbs.db
 .obsidian/cache/
 
 # Obsidian plugin binaries/data
+.obsidian/community-plugins.json
 .obsidian/plugins/
 
 # unnecessary files
 */input/
 */workspace/
+/audio/

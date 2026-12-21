@@ -78,6 +78,10 @@ flowchart LR
 
 图：按指令流和数据流各为单或多划分出 SISD、SIMD、MISD、MIMD 四类，注意横轴是指令、纵轴是数据。四个象限依次是 SISD（左下）、MISD（右下）、SIMD（左上）、MIMD（右上）。
 
+![指令流与数据流示意](../assets/l09-flynn.svg)
+
+图：指令流与数据流示意
+
 > [!info] 可视化资源
 > [Wikipedia：Flynn 分类（Flynn's taxonomy）](https://en.wikipedia.org/wiki/Flynn%27s_taxonomy)：对照四张示意图，看指令池与数据池分别连到几个处理单元，体会“指令流 × 数据流”两个独立维度如何划出 SISD/SIMD/MISD/MIMD。
 
