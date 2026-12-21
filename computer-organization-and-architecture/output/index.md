@@ -20,3 +20,5 @@ course: "coa"
 - [L10 同态加密加速与大模型推理](L10/index.md)
 - [L11 GPU 体系架构](L11/index.md)
 - [L12 非易失性存储器](L12/index.md)
+- [L13 SSD 内部结构与闪存管理](L13/index.md)
+- [L14 SSD 控制器与 RAID](L14/index.md)
